@@ -1,0 +1,105 @@
+body {
+  background: #f3f2ef;
+  font-family: "Inter", Arial, sans-serif;
+}
+.btn-primary {
+  background-color: #f3f3ef !important;
+  border-color: #f3f3ef !important;
+  color: #333 !important; /* Biar teksnya tetap kebaca */
+}
+
+.btn-primary:hover {
+  background-color: #e0dfda !important;
+  border-color: #e0dfda !important;
+}
+
+.hero {
+  background: white;
+  padding: 50px;
+  border-radius: 18px;
+  margin-top: 40px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #dcdcdc;
+}
+
+.card-section {
+  background: white;
+  padding: 35px;
+  margin-top: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.text-section {
+  line-height: 1.7;
+  color: #444;
+}
+
+.learning-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.25s;
+}
+
+.learning-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.learning-card h5 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.learning-card p {
+  color: #555;
+}
+
+.activity-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.25s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.activity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.activity-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.activity-card h5 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.activity-card p {
+  color: #555;
+  margin-bottom: 0;
+}
